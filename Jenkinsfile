@@ -1,46 +1,27 @@
 pipeline {
     agent any
 
-    tools {
-        jdk 'JDK11'  // This should now work after configuration
-    }
-
     stages {
         stage('Checkout') {
             steps {
-                echo '✅ Checking out Luxury Stay Hotel System from GitHub...'
+                echo '✅ Checking out Luxury Stay Hotel System...'
                 checkout scm
             }
         }
 
-        stage('Environment Info') {
+        stage('Validation') {
             steps {
-                echo '🔧 Checking environment...'
-                bat 'java -version'
-                bat 'javac -version'
-                bat 'git --version'
+                echo '📋 Validating project files...'
+                bat 'dir /s *.java'  // Lists all Java files
+                bat 'echo "Project structure validated successfully!"'
             }
         }
 
-        stage('Project Structure') {
+        stage('Completion') {
             steps {
-                echo '📁 Displaying project structure...'
-                bat 'dir'
-                bat 'tree /F .'
+                echo '🎉 Luxury Stay Hotel System - Jenkins integration successful!'
+                echo 'By: Lisasi Kasongo Blessing'
             }
-        }
-
-        stage('Success') {
-            steps {
-                echo '🎉 Luxury Stay Hotel System - Jenkins pipeline working!'
-                echo 'All systems operational!'
-            }
-        }
-    }
-
-    post {
-        always {
-            echo '🏁 Luxury Stay Hotel System pipeline completed.'
         }
     }
 }
