@@ -35,4 +35,8 @@ public class GuestManager {
         }
         System.out.println("=============================");
     }
+
+    public int getTotalGuests() {
+        return guests.size();
+    }
 }
