@@ -41,4 +41,12 @@ public class RoomManager {
         }
         System.out.println("==================");
     }
+
+    public int getAvailableRoomCount() {
+        int count = 0;
+        for (Room room : rooms) {
+            if (room.isAvailable()) count++;
+        }
+        return count;
+    }
 }
