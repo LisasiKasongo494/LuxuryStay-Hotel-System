@@ -39,5 +39,16 @@ public class HotelManagementSystem {
         System.out.println("4. Hotel Summary:");
         System.out.println("Hotel setup completed successfully!");
         System.out.println("All systems operational.");
+
+
+        System.out.println("5. Testing guest retrieval:");
+        Guest foundGuest = guestManager.getGuest("G002");
+        if (foundGuest != null) {
+            System.out.println("Found guest: " + foundGuest.getName() + " - " + foundGuest.getEmail());
+        } else {
+            System.out.println("Guest not found");
+        }
+
+        System.out.println("\n=== SYSTEM READY ===");
     }
 }
