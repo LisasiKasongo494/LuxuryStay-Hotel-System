@@ -23,4 +23,8 @@ public class Guest {
     public String toString() {
         return "Guest ID: " + guestId + " | Name: " + name + " | Email: " + email + " | Phone: " + phone;
     }
+
+    public String getGuestInfo() {
+        return "Guest: " + name + " (" + guestId + ") - Contact: " + email;
+    }
 }
