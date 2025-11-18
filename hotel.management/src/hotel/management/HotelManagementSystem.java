@@ -1,5 +1,10 @@
 package hotel.management;
 
+/**
+ * Main hotel management system application
+ * Author: Lisasi Kasongo
+ */
+
 import premium.guests.Guest;
 import premium.guests.GuestManager;
 import luxury.rooms.Room;
