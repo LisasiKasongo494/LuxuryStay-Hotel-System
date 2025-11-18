@@ -28,4 +28,10 @@ public class Room {
         String status = available ? "AVAILABLE" : "OCCUPIED";
         return "Room: " + roomNumber + " | Type: " + roomType + " | Price: $" + price + " | Status: " + status;
     }
+
+    public boolean isValidRoom() {
+        return roomNumber != null && !roomNumber.isEmpty() &&
+                roomType != null && !roomType.isEmpty() &&
+                price > 0;
+    }
 }
