@@ -28,4 +28,8 @@ public class Room {
         String status = available ? "AVAILABLE" : "OCCUPIED";
         return "Room: " + roomNumber + " | Type: " + roomType + " | Price: $" + price + " | Status: " + status;
     }
+
+    public String getRoomDetails() {
+        return roomNumber + " - " + roomType + " - $" + price;
+    }
 }
