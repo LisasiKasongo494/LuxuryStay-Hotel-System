@@ -23,4 +23,10 @@ public class Guest {
     public String toString() {
         return "Guest ID: " + guestId + " | Name: " + name + " | Email: " + email + " | Phone: " + phone;
     }
+
+    public boolean isValidGuest() {
+        return guestId != null && !guestId.isEmpty() &&
+                name != null && !name.isEmpty() &&
+                email != null && email.contains("@");
+    }
 }
