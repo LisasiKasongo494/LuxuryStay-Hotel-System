@@ -1,5 +1,10 @@
 package premium.guests;
 
+/**
+ * GuestManager class for guest operations
+ * Author: Lisasi kasongo
+ */
+
 import java.util.ArrayList;
 import java.util.List;
 

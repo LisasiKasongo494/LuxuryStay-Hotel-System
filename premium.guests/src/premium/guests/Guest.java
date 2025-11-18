@@ -1,5 +1,10 @@
 package premium.guests;
 
+/**
+ * Guest class for managing guest information
+ * Author: Lisasi kasongo
+ */
+
 public class Guest {
     private String guestId;
     private String name;

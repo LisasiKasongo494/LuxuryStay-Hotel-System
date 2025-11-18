@@ -1,5 +1,10 @@
 package luxury.rooms;
 
+/**
+ * Room class for room inventory management
+ * Author: Lisasi Kasongo
+ */
+
 public class Room {
     private String roomNumber;
     private String roomType;

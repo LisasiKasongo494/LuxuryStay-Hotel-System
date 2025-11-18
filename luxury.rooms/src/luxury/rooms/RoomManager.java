@@ -1,5 +1,10 @@
 package luxury.rooms;
 
+/**
+ * RoomManager class for room operations
+ * Author: Lisasi Kasongo
+ */
+
 import java.util.ArrayList;
 import java.util.List;
 
