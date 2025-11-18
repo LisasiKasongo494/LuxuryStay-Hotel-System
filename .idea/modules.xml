@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/LuxuryStay-Hotel-System.iml" filepath="$PROJECT_DIR$/LuxuryStay-Hotel-System.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hotel.management/hotel.management.iml" filepath="$PROJECT_DIR$/hotel.management/hotel.management.iml" />
+      <module fileurl="file://$PROJECT_DIR$/luxury.rooms/luxury.rooms.iml" filepath="$PROJECT_DIR$/luxury.rooms/luxury.rooms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/premium.guests/premium.guests.iml" filepath="$PROJECT_DIR$/premium.guests/premium.guests.iml" />
+    </modules>
+  </component>
+</project>
