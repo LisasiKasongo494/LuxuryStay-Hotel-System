@@ -18,12 +18,14 @@ public class HotelManagementSystem {
         roomManager.addRoom(new Room("101", "Deluxe Suite", 299.99));
         roomManager.addRoom(new Room("102", "Executive Suite", 199.99));
         roomManager.addRoom(new Room("201", "Presidential Suite", 499.99));
+        roomManager.addRoom(new Room("301", "Penthouse Suite", 799.99));
         System.out.println();
 
         // Add some guests
         System.out.println("2. Registering guests:");
         guestManager.addGuest(new Guest("G001", "John Smith", "john.smith@email.com", "+1234567890"));
         guestManager.addGuest(new Guest("G002", "Emma Johnson", "emma.j@email.com", "+0987654321"));
+        guestManager.addGuest(new Guest("G003", "Michael Brown", "m.brown@email.com", "+1122334455"));
         System.out.println();
 
         // Display all information
@@ -33,5 +35,9 @@ public class HotelManagementSystem {
         roomManager.displayAllRooms();
         System.out.println();
         roomManager.displayAvailableRooms();
+
+        System.out.println("4. Hotel Summary:");
+        System.out.println("Hotel setup completed successfully!");
+        System.out.println("All systems operational.");
     }
 }
